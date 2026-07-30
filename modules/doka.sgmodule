@@ -1,0 +1,8 @@
+#!name=Doka
+#!desc=Doka Pro heehe
+
+[MITM]
+hostname = %APPEND% www.yindoka.com
+
+[Script]
+http-response ^https:\/\/www\.yindoka\.com\/apple\/(vip-detail|check-subscription-status|validate-receipt) script-path= https://raw.githubusercontent.com/lvbang1111111/ios/refs/heads/main/js/doka.js,requires-body=true,timeout=60,tag=Doka
