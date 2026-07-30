@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>PayloadContent</key>
+    <array>
+        <dict>
+            <key>DNSSettings</key>
+            <dict>
+                <key>DNSProtocol</key>
+                <string>HTTPS</string>
+                <key>ServerURL</key>
+                <string>https://127.0.0.1/1110</string>
+                <key>SupplementalMatchDomains</key>
+                <array>
+                    <string>revenuecat.com</string>
+                    <string>api.revenuecat.com</string>
+                </array>
+            </dict>
+            <key>PayloadDisplayName</key>
+            <string>Locket Gold Dns</string>
+            <key>PayloadIdentifier</key>
+            <string>com.lvbang.profile.dns.2026.a1</string>
+            <key>PayloadType</key>
+            <string>com.apple.dnsSettings.managed</string>
+            <key>PayloadUUID</key>
+            <string>F2A97E31-6D44-47A8-B0C5-2E8A1D9B6F72</string>
+            <key>PayloadVersion</key>
+            <integer>1</integer>
+        </dict>
+    </array>
+    <key>PayloadDescription</key>
+    <string>Giữ Locket Gold không cần VPN...</string>
+    <key>PayloadDisplayName</key>
+    <string>LVBang</string>
+    <key>PayloadIdentifier</key>
+    <string>com.lvbang.profile.main.2026.a1</string>
+    <key>PayloadOrganization</key>
+    <string>Luong Van Bang</string>
+    <key>PayloadRemovalDisallowed</key>
+    <false/>
+    <key>PayloadType</key>
+    <string>Configuration</string>
+    <key>PayloadUUID</key>
+    <string>B54E1D7C-80A2-4F66-AC91-93D7E2B1F468</string>
+    <key>PayloadVersion</key>
+    <integer>1</integer>
+</dict>
+</plist>
